@@ -69,10 +69,6 @@ const EN = [
     q: "Which songs can I use, and can I publish what I made?",
     a: "Use your own recordings, or songs whose rights you have. For your own practice at home, using a song you bought is usually fine; publishing or sharing a separated or harmonized version of someone else's song usually needs the permission of the rights holders.",
   },
-  {
-    q: "Can I use it offline?",
-    a: "After your first separation, the app, the AI model, and the separation engine are kept on your device, so it opens and works without a connection. You can also add it to your home screen.",
-  },
 ];
 
 const JA = [
@@ -142,10 +138,6 @@ const JA = [
     q: "どんな曲を使えますか？ 作ったものを公開してもいいですか？",
     a: "自分の録音か、権利を持っている曲を使ってください。購入した曲を自宅で自分の練習に使うのは、ふつう問題ありません。他人の曲を分離したものやハモリを付けたものを公開・共有するには、ふつう権利者の許可が必要です。",
   },
-  {
-    q: "オフラインで使えますか？",
-    a: "一度分離すると、アプリ・AI モデル・分離のプログラムが端末に保存されるので、通信がなくても開いて使えます。ホーム画面に追加することもできます。",
-  },
 ];
 
 const list = (items) => `<dl class="faq">\n${items.map((x) => `  <dt${x.id ? ` id="${x.id}"` : ""}>${x.q}</dt>\n  <dd>${x.a}</dd>`).join("\n")}\n</dl>`;
@@ -158,7 +150,7 @@ export default {
     heading: "Frequently asked questions",
     nav: "FAQ",
     description:
-      "Answers to common questions about Vocal Harmony Maker: privacy, what it makes, which harmony parts, supported files, how long it takes, the AI model download, wrong notes, key change, saving MP3 files, which songs you can use, and offline use.",
+      "Answers to common questions about Vocal Harmony Maker: privacy, what it makes, which harmony parts, supported files, how long it takes, the AI model download, wrong notes, key change, saving MP3 files, and which songs you can use.",
     faq: EN,
     body: () => `<p class="lead">Short answers to common questions. For step-by-step instructions, see the <a href="../guide/">guide</a>.</p>\n${list(EN)}`,
   },
@@ -167,7 +159,7 @@ export default {
     heading: "よくある質問",
     nav: "よくある質問",
     description:
-      "Vocal Harmony Maker についてのよくある質問。プライバシー、できあがるもの、作れるハモリ、開けるファイル、かかる時間、AI モデルのダウンロード、外れた音、キーの変更、MP3 の保存、使える曲、オフライン。",
+      "Vocal Harmony Maker についてのよくある質問。プライバシー、できあがるもの、作れるハモリ、開けるファイル、かかる時間、AI モデルのダウンロード、外れた音、キーの変更、MP3 の保存、使える曲。",
     faq: JA,
     body: () => `<p class="lead">よくある質問への短い回答です。詳しい手順は<a href="../guide/">使い方ガイド</a>をご覧ください。</p>\n${list(JA)}`,
   },
