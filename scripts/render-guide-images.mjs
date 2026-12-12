@@ -56,7 +56,8 @@ const server = createServer(async (req, res) => {
   const file = normalize(join(PUBLIC, path));
   if (!file.startsWith(PUBLIC)) return res.writeHead(403).end();
   try {
-    res.writeHead(200, { "Content-Type": TYPES[extname(file)] || "application/octet-stream" }).end(await readFile(file));
+    const body = await readFile(file);
+    res.writeHead(200, { "Content-Type": TYPES[extname(file)] || "application/octet-stream" }).end(body);
   } catch {
     res.writeHead(404).end();
   }
