@@ -6,7 +6,7 @@ const EN = [
   { q: "Is Vocal Harmony Maker free?", a: "Yes. It is free, with no sign-up and no account." },
   {
     q: "Is my song uploaded?",
-    a: 'No. The song is read, separated, analyzed, and played only in your browser. Nothing about it is sent anywhere. See the <a href="../privacy/">privacy policy</a>.',
+    a: 'No. The song is read, separated, analyzed, and played only in your browser. Nothing about it is sent anywhere. See the <a href="/privacy/#vocalharmonymaker">privacy policy</a>.',
   },
   {
     q: "What does it make?",
@@ -75,7 +75,7 @@ const JA = [
   { q: "無料ですか？", a: "はい。無料で、登録やアカウントは不要です。" },
   {
     q: "曲はアップロードされますか？",
-    a: 'いいえ。曲の読み込み・分離・解析・再生はブラウザの中だけで行い、曲に関する情報はどこにも送りません。<a href="../privacy/">プライバシーポリシー</a>をご覧ください。',
+    a: 'いいえ。曲の読み込み・分離・解析・再生はブラウザの中だけで行い、曲に関する情報はどこにも送りません。<a href="/ja/privacy/#vocalharmonymaker">プライバシーポリシー</a>をご覧ください。',
   },
   {
     q: "何ができあがりますか？",
@@ -144,6 +144,7 @@ const list = (items) => `<dl class="faq">\n${items.map((x) => `  <dt${x.id ? ` i
 
 export default {
   slug: "faq",
+  modified: "2026-12-08",
   faq: true,
   en: {
     title: "Vocal Harmony Maker FAQ",

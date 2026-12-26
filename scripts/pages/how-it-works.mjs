@@ -5,6 +5,7 @@ import { MODEL_MB, SPLIT_SEC, TOP_KHZ } from "./app.mjs";
 
 export default {
   slug: "how-it-works",
+  modified: "2026-11-27",
   en: {
     title: "How a Harmony Is Made from a Song's Vocals: AI Separation, Chords, and Pitch Shifting",
     heading: "How the harmony is made from the vocals",
