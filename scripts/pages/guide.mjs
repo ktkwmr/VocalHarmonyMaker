@@ -6,6 +6,7 @@ const FIRST_MB = MODEL_MB + ENGINE_MB.cpu;
 
 export default {
   slug: "guide",
+  modified: "2026-12-08",
   en: {
     title: "How to Use Vocal Harmony Maker: Add a Harmony to a Song's Vocals",
     heading: "How to use Vocal Harmony Maker",
@@ -140,7 +141,7 @@ export default {
   <li>The mixer settings: each part's fader and mute, and the master volume.</li>
   <li>The app itself, so it opens quickly. You can add it to your home screen.</li>
 </ul>
-<p>Your song, the separated parts, the chords, and the harmony are not saved and are never uploaded. See the <a href="../privacy/">privacy policy</a>.</p>
+<p>Your song, the separated parts, the chords, and the harmony are not saved and are never uploaded. See the <a href="/privacy/#vocalharmonymaker">privacy policy</a>.</p>
 `,
   },
   ja: {
@@ -277,7 +278,7 @@ export default {
   <li>ミキサーの設定：各パートのフェーダーとミュート、全体の音量。</li>
   <li>アプリ本体（すぐに開けるように）。ホーム画面に追加することもできます。</li>
 </ul>
-<p>曲・分離したパート・コード・ハモリは保存せず、アップロードもしません。<a href="../privacy/">プライバシーポリシー</a>をご覧ください。</p>
+<p>曲・分離したパート・コード・ハモリは保存せず、アップロードもしません。<a href="/ja/privacy/#vocalharmonymaker">プライバシーポリシー</a>をご覧ください。</p>
 `,
   },
 };

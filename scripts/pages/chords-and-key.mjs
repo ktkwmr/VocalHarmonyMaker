@@ -4,6 +4,7 @@ import { img } from "./shots.mjs";
 
 export default {
   slug: "chords-and-key",
+  modified: "2026-11-27",
   en: {
     title: "Find the Chords and BPM of a Song, Edit Them, and Change the Key of the Song and Its Harmony",
     heading: "Chords, tempo, and key change",

@@ -4,6 +4,7 @@ import { img } from "./shots.mjs";
 
 export default {
   slug: "harmony",
+  modified: "2026-11-27",
   en: {
     title: "Practice Singing Harmonies: Make a Harmony Part from Any Song's Vocals",
     heading: "Practicing harmonies: a harmony part made from the vocals",
