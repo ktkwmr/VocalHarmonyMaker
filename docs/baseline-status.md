@@ -38,7 +38,7 @@
 | 3-7 | インストールの案内 | ❌ | 任意 |
 | 3-8 | アイコンの生成 | ✅ | `scripts/render-icons.mjs`（Playwright は `createRequire` で読む） |
 | 3-9 | COEP とワーカーのスクリプト | ✅ | `sw.js` の `withWorkerHeaders`。E2E で SW が制御する 2 回目の訪問と日本語ページの分離を確認 |
-| 3-10 | CDN のオフライン対応 | ✅ | ONNX Runtime Web 1.30.0 の 6 ファイルと lamejs。モデルは `vocalharmonymaker-model-v2`（`KEEP`） |
+| 3-10 | CDN のオフライン対応 | ✅ | ONNX Runtime Web 1.31.1 の 6 ファイルと lamejs。モデルは `vocalharmonymaker-model-v2`（`KEEP`） |
 | 4-1〜4-3 | I18N・言語の決め方・日本語ページの生成 | ✅ | |
 | 4-4 | 日本語の検索用タイトル・説明 | 👤 | `scripts/build-ja.mjs` 冒頭の案を確認 |
 | 4-7 | `<base>` と URL | ✅ | E2E で `/ja/` の分離とハモリを確認 |

@@ -3,7 +3,7 @@
 // context.route also catches the requests the Service Worker makes (page.route does not).
 import { readFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
-export const ORT_URL = "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.30.0/dist/";
+export const ORT_URL = "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/";
 export const LAME_URL = "https://cdn.jsdelivr.net/npm/@breezystack/lamejs@1.2.7/dist/lamejs.js";
 const CORS = { "access-control-allow-origin": "*", "cross-origin-resource-policy": "cross-origin" };
 export async function routeCdn(context, ortDir, lameFile) {

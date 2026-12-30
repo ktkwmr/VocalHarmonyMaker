@@ -96,7 +96,7 @@ npx wrangler dev        # http://localhost:8787/vocalharmonymaker/ (downloads th
 Tests (Playwright with the Chromium in your environment; the CDN files come from npm packages):
 
 ```sh
-npm pack onnxruntime-web@1.30.0 @breezystack/lamejs@1.2.7   # then extract both .tgz files
+npm pack onnxruntime-web@1.31.1 @breezystack/lamejs@1.2.7   # then extract both .tgz files
 node scripts/test/make-test-song.mjs /tmp/audio               # song.wav (the made-up song, Am F C G at 120 BPM), and song.mp4 / song.webm with ffmpeg
 node scripts/test/serve.mjs 8788 /tmp/audio &                 # public/ with the headers of public/_headers
 node scripts/test/e2e.mjs http://localhost:8788 /tmp/audio <onnxruntime-web>/package/dist <lamejs>/package/dist/lamejs.js
